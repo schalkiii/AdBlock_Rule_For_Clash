@@ -3,7 +3,7 @@
 # Homepage: https://github.com/REIJI007/AdBlock_Rule_For_Clash
 # LICENSE1: https://github.com/REIJI007/AdBlock_Rule_For_Clash/blob/main/LICENSE-GPL 3.0
 # LICENSE2: https://github.com/REIJI007/AdBlock_Rule_For_Clash/blob/main/LICENSE-CC-BY-NC-SA 4.0
-# Generated on: 2026-12-01 14:53:08
+# Generated on: 2026-12-02 11:42:07
 # Generated AdBlock rules
 # Total entries: 748292
 
@@ -622137,6 +622137,7 @@ payload:
 - 'puwit4xq0em4vpo4.net.daraz.com'
 - 'puzfylfigsk236a2.net.daraz.com'
 - 'puzzle.spiriteq.com'
+- 'pv-track.venatus.com'
 - 'pv.95bvt11mgwlw1lz8b.cyou'
 - 'pv.datacaciques.com'
 - 'pv.hd.sohu.com'
@@ -693096,7 +693097,6 @@ payload:
 - 'tourism.1897pentagram.com'
 - 'tourism.cowboystatedaily.com'
 - 'tourism.net.brillen.de'
-- 'tourism.visitorlando.com'
 - 'tourismandeventsquee.tt.omtrdc.net'
 - 'tourismaustralia.tt.omtrdc.net'
 - 'tourismeqc.net.daraz.com'
