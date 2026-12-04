@@ -3,9 +3,9 @@
 # Homepage: https://github.com/REIJI007/AdBlock_Rule_For_Clash
 # LICENSE1: https://github.com/REIJI007/AdBlock_Rule_For_Clash/blob/main/LICENSE-GPL 3.0
 # LICENSE2: https://github.com/REIJI007/AdBlock_Rule_For_Clash/blob/main/LICENSE-CC-BY-NC-SA 4.0
-# Generated on: 2026-12-03 11:13:32
+# Generated on: 2026-12-04 12:17:31
 # Generated AdBlock rules
-# Total entries: 748136
+# Total entries: 748142
 
 payload:
 - '0--skitch--0.tt.omtrdc.net'
@@ -50896,6 +50896,7 @@ payload:
 - 'aiasst.allinadventures.com'
 - 'aib.net.daraz.com'
 - 'aibe.net.daraz.com'
+- 'aibot.gov.gr'
 - 'aic.kigyo-support.com'
 - 'aicipc.actonservice.com'
 - 'aicod.dondi.it'
@@ -458313,6 +458314,7 @@ payload:
 - 'embeddedworld.net.daraz.com'
 - 'embedx.name'
 - 'ember-cf-netlify.cdn-x.net'
+- 'ember-static.xyz'
 - 'ember.hoodsly.com'
 - 'embillingcisco-capwap-controlleril.freybillingcisco-capwap-controller.net.daraz.com'
 - 'embknh.perriconemd.com'
@@ -563905,7 +563907,6 @@ payload:
 - 'logs.gshopper.com'
 - 'logs.hot-india.com'
 - 'logs.hotzcam.com'
-- 'logs.insight.rapid7.com'
 - 'logs.ironsrc.mobi'
 - 'logs.live7mm.tv'
 - 'logs.livecamlovetr.com'
@@ -582915,6 +582916,7 @@ payload:
 - 'mockmaprcommunications.store'
 - 'mod.leftnewsex.com'
 - 'modalidades.acsr46.net.daraz.com.net.daraz.com'
+- 'model-api.learnings.ai'
 - 'model1.hedgeye.com'
 - 'model2.hedgeye.com'
 - 'modelhub.demo-us.cloud.tt.omtrdc.net'
@@ -588708,6 +588710,7 @@ payload:
 - 'nmetrics.virginmoney.com.au'
 - 'nmf.thegoodbroker.co.nz'
 - 'nmfues.1800baskets.com'
+- 'nmgassets.com'
 - 'nmgdevgdk12130.accountart-of-falco.tt-qe-ci1.omtrdc.net'
 - 'nmggycsm.net.daraz.com'
 - 'nmgmt-pay.emailvimgmt-payion.ebmgmt-pay.net.daraz.com'
@@ -605133,6 +605136,7 @@ payload:
 - 'observability.stripchat.ooo'
 - 'observability.stripchat.run'
 - 'observability.tt.omtrdc.net'
+- 'observability.x5.ru'
 - 'observery.net.daraz.com'
 - 'observium.tt.omtrdc.net'
 - 'observus.makemypatch.com'
@@ -616943,6 +616947,7 @@ payload:
 - 'pixel-conversion.apps.seabroadnet.com'
 - 'pixel-frontend.avito.ru'
 - 'pixel-img.com'
+- 'pixel-pinger.aistrm.net'
 - 'pixel-static.spotify.com'
 - 'pixel.1und1.de'
 - 'pixel.4pcdn.de'
@@ -622047,6 +622052,7 @@ payload:
 - 'puwit4xq0em4vpo4.net.daraz.com'
 - 'puzfylfigsk236a2.net.daraz.com'
 - 'puzzle.spiriteq.com'
+- 'pv-track.pxtrkapp.com'
 - 'pv-track.venatus.com'
 - 'pv.95bvt11mgwlw1lz8b.cyou'
 - 'pv.datacaciques.com'
