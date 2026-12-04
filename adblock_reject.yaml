@@ -3,9 +3,9 @@
 # Homepage: https://github.com/REIJI007/AdBlock_Rule_For_Clash
 # LICENSE1: https://github.com/REIJI007/AdBlock_Rule_For_Clash/blob/main/LICENSE-GPL 3.0
 # LICENSE2: https://github.com/REIJI007/AdBlock_Rule_For_Clash/blob/main/LICENSE-CC-BY-NC-SA 4.0
-# Generated on: 2026-12-04 12:17:31
+# Generated on: 2026-12-04 21:53:59
 # Generated AdBlock rules
-# Total entries: 748142
+# Total entries: 748145
 
 payload:
 - '0--skitch--0.tt.omtrdc.net'
@@ -116257,6 +116257,7 @@ payload:
 - 'datafront.co'
 - 'dataga.diviandtamarijnaruba.com'
 - 'datagtm.apostou.bet.br'
+- 'datahighway-web.fancode.com'
 - 'datahossistore.hossishop.com'
 - 'datahq.actonservice.com'
 - 'datahub.linkate.me'
@@ -661251,6 +661252,7 @@ payload:
 - 'ssp.mediation.trnox.com'
 - 'ssp.ngf132.com'
 - 'ssp.otm-r.com'
+- 'ssp.qq.com'
 - 'ssp.semuadisini.xyz'
 - 'sspapi-prd.samsungrs.com'
 - 'sspkbf.ragtag.jp'
@@ -717063,6 +717065,7 @@ payload:
 - 'vmat.fanpass.fr'
 - 'vmat.fanpass.net'
 - 'vmats.topnutritioncoaching.com'
+- 'vmax-ads.fancode.com'
 - 'vmbg-tw-scr-asc.net.daraz.com'
 - 'vmc.tt-stage-ci1.omtrdc.net'
 - 'vmcitsnaw003w.myavlive.com'
