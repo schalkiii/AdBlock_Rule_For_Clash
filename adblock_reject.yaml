@@ -3,9 +3,9 @@
 # Homepage: https://github.com/REIJI007/AdBlock_Rule_For_Clash
 # LICENSE1: https://github.com/REIJI007/AdBlock_Rule_For_Clash/blob/main/LICENSE-GPL 3.0
 # LICENSE2: https://github.com/REIJI007/AdBlock_Rule_For_Clash/blob/main/LICENSE-CC-BY-NC-SA 4.0
-# Generated on: 2026-12-05 11:11:04
+# Generated on: 2026-12-05 19:58:04
 # Generated AdBlock rules
-# Total entries: 748146
+# Total entries: 748151
 
 payload:
 - '0--skitch--0.tt.omtrdc.net'
@@ -38070,6 +38070,7 @@ payload:
 - '7tm.nuibkb6t38m1k5.cyou'
 - '7tristagecisco-capwap-controllerl-lib-ht-1.net.daraz.com'
 - '7txaffbthh979xwf.administrator.net.daraz.com'
+- '7ut9n4f4ugecpyk1.rest'
 - '7v.tmwnwlo5c1e3z43.cfd'
 - '7v1ez8fu0a3btvxd.bellsouth.net.daraz.com'
 - '7veerrc2ubwimhl-c.adktrack34.xyz'
@@ -623503,6 +623504,7 @@ payload:
 - 'qznyclsj.envion.se'
 - 'qzosds.gabalnara.com'
 - 'qzouog.demar3.co.kr'
+- 'qzozgfo9qk12z7e.cfd'
 - 'qzpki.vacationangel.com'
 - 'qzpkxf.edenboutique.ro'
 - 'qzppzo.debbiemeyer.co.kr'
@@ -630929,6 +630931,7 @@ payload:
 - 'ruehg.dotcompliancegroup.com'
 - 'ruentication.r-dw-1.net.daraz.com'
 - 'rugfrfji.win'
+- 'rugosaaidman.click'
 - 'rugs.luxuriousrugs.com.au'
 - 'rugsdata.scallopedrugs.com'
 - 'rugttt.robinson.com'
@@ -678172,6 +678175,7 @@ payload:
 - 'stats.bigsim.de'
 - 'stats.bildconnect.de'
 - 'stats.bimbase.nl'
+- 'stats.bingr.one'
 - 'stats.binki.es'
 - 'stats.birdhaus.store'
 - 'stats.bjs.com'
@@ -724041,6 +724045,7 @@ payload:
 - 'wst.brunabiscalchini.com.br'
 - 'wstat.ozon.ru'
 - 'wstats.ageverif.com'
+- 'wstats.cyou'
 - 'wstfad.hausgold.de'
 - 'wstin-season.net.daraz.com'
 - 'wstpush-mobile.terra.com'
