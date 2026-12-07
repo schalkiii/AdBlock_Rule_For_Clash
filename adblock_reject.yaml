@@ -3,9 +3,9 @@
 # Homepage: https://github.com/REIJI007/AdBlock_Rule_For_Clash
 # LICENSE1: https://github.com/REIJI007/AdBlock_Rule_For_Clash/blob/main/LICENSE-GPL 3.0
 # LICENSE2: https://github.com/REIJI007/AdBlock_Rule_For_Clash/blob/main/LICENSE-CC-BY-NC-SA 4.0
-# Generated on: 2026-12-07 12:32:25
+# Generated on: 2026-12-08 00:05:22
 # Generated AdBlock rules
-# Total entries: 748151
+# Total entries: 748154
 
 payload:
 - '0--skitch--0.tt.omtrdc.net'
@@ -63978,6 +63978,7 @@ payload:
 - 'beacon.instantfapcams.com'
 - 'beacon.itmedia.jp'
 - 'beacon.kmi-us.com'
+- 'beacon.logging.zozo.com'
 - 'beacon.lycos.com'
 - 'beacon.myavlive.com'
 - 'beacon.nc-net.or.jp'
@@ -574036,6 +574037,7 @@ payload:
 - 'maticketge.lib-oa-1.net.daraz.com'
 - 'maticooads.com'
 - 'matisha.byn.app'
+- 'matk.temu.com'
 - 'matka.net.daraz.com'
 - 'matlasl-europewest.partner.net.daraz.com'
 - 'mato.clanto.cloud'
@@ -704742,6 +704744,7 @@ payload:
 - 'u.fordprotectplans.com'
 - 'u.getevo.ai'
 - 'u.getgoose.com'
+- 'u.gh-proxy.com'
 - 'u.grow-talents.de'
 - 'u.ht-2.net.daraz.com'
 - 'u.ie.h24.news'
