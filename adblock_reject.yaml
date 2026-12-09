@@ -3,9 +3,9 @@
 # Homepage: https://github.com/REIJI007/AdBlock_Rule_For_Clash
 # LICENSE1: https://github.com/REIJI007/AdBlock_Rule_For_Clash/blob/main/LICENSE-GPL 3.0
 # LICENSE2: https://github.com/REIJI007/AdBlock_Rule_For_Clash/blob/main/LICENSE-CC-BY-NC-SA 4.0
-# Generated on: 2026-12-09 10:12:33
+# Generated on: 2026-12-09 22:53:16
 # Generated AdBlock rules
-# Total entries: 780009
+# Total entries: 780013
 
 payload:
 - '0--skitch--0.tt.omtrdc.net'
@@ -89811,6 +89811,7 @@ payload:
 - 'classica-stage.captchaclub.net.daraz.com'
 - 'classica.lagu123.net.daraz.com'
 - 'classicsstagingstagingdoitruy.net.daraz.com'
+- 'classify-app-in.allawnos.com'
 - 'classroom-bejav.assets.net.daraz.com'
 - 'classroom.ecmsvision.net.daraz.com'
 - 'classroominc.actonservice.com'
@@ -551740,6 +551741,7 @@ payload:
 - 'intel-trk.lloydslistintelligence.com'
 - 'intel-trk.primalpictures.com'
 - 'intel.eobroadcast.net.daraz.com'
+- 'intel.thehub.ca'
 - 'intel.web.noleggiare.it'
 - 'intelcorporation.tt.omtrdc.net'
 - 'intelledox.actonservice.com'
@@ -635904,6 +635906,7 @@ payload:
 - 'obsv-ingest.jointreeline.com'
 - 'obtfhl.bellemaison.jp'
 - 'obtqre.contactlensking.com'
+- 'obus-conf-in.heytapmobile.com'
 - 'obus-in.dc.heytapmobile.com'
 - 'obutl.4patriots.com'
 - 'obvio.vetanatomia.com.br'
@@ -638642,6 +638645,7 @@ payload:
 - 'other.appcpi.net'
 - 'othisf.tagomago.pl'
 - 'othvwz.thelittlegreenbag.be'
+- 'otidapi.com'
 - 'otioqs.srcasino.es'
 - 'otkhyc.bueromarkt-ag.de'
 - 'otl.minefun.io'
