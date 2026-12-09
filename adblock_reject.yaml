@@ -3,7 +3,7 @@
 # Homepage: https://github.com/REIJI007/AdBlock_Rule_For_Clash
 # LICENSE1: https://github.com/REIJI007/AdBlock_Rule_For_Clash/blob/main/LICENSE-GPL 3.0
 # LICENSE2: https://github.com/REIJI007/AdBlock_Rule_For_Clash/blob/main/LICENSE-CC-BY-NC-SA 4.0
-# Generated on: 2026-12-09 00:44:12
+# Generated on: 2026-12-09 10:12:33
 # Generated AdBlock rules
 # Total entries: 780009
 
@@ -64059,7 +64059,6 @@ payload:
 - 'beacon.instantfapcams.com'
 - 'beacon.itmedia.jp'
 - 'beacon.kmi-us.com'
-- 'beacon.logging.zozo.com'
 - 'beacon.lycos.com'
 - 'beacon.myavlive.com'
 - 'beacon.nc-net.or.jp'
@@ -593990,6 +593989,7 @@ payload:
 - 'logging.prefixbox.com'
 - 'logging.pw.adn.cloud'
 - 'logging.theplatformatl.com'
+- 'logging.zozo.com'
 - 'loggingservices.tribune.com'
 - 'loggly.cheatsheet.com'
 - 'loggly.com'
