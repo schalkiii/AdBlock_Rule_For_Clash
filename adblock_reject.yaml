@@ -3,9 +3,9 @@
 # Homepage: https://github.com/REIJI007/AdBlock_Rule_For_Clash
 # LICENSE1: https://github.com/REIJI007/AdBlock_Rule_For_Clash/blob/main/LICENSE-GPL 3.0
 # LICENSE2: https://github.com/REIJI007/AdBlock_Rule_For_Clash/blob/main/LICENSE-CC-BY-NC-SA 4.0
-# Generated on: 2026-12-09 22:53:16
+# Generated on: 2026-12-10 13:20:28
 # Generated AdBlock rules
-# Total entries: 780013
+# Total entries: 780014
 
 payload:
 - '0--skitch--0.tt.omtrdc.net'
@@ -98635,6 +98635,7 @@ payload:
 - 'clubpartnerkube-partner.net.daraz.com'
 - 'clubpartnerpush.net.daraz.com'
 - 'clubpartnerwww.tester-partner-assets.net.daraz.com'
+- 'clumsy.xhamster.com'
 - 'clupudappr-is-1-2.net.daraz.com'
 - 'cluster-416d8c72-2abb-4.tt-qe-ci1.omtrdc.net'
 - 'cluster-5420dcc9-a761-4.tt.omtrdc.net'
