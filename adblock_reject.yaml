@@ -3,9 +3,9 @@
 # Homepage: https://github.com/REIJI007/AdBlock_Rule_For_Clash
 # LICENSE1: https://github.com/REIJI007/AdBlock_Rule_For_Clash/blob/main/LICENSE-GPL 3.0
 # LICENSE2: https://github.com/REIJI007/AdBlock_Rule_For_Clash/blob/main/LICENSE-CC-BY-NC-SA 4.0
-# Generated on: 2026-12-11 04:59:37
+# Generated on: 2026-12-11 18:46:23
 # Generated AdBlock rules
-# Total entries: 780016
+# Total entries: 780019
 
 payload:
 - '0--skitch--0.tt.omtrdc.net'
@@ -51284,6 +51284,7 @@ payload:
 - 'aivvr.laredoute.co.uk'
 - 'aivzcmvrl8ll6rx7.mobilecl.bellsouth.net.daraz.com'
 - 'aix.apidocscar37.net.daraz.com'
+- 'aixczpyxgcbiu.space'
 - 'aixmqgygvui.com'
 - 'aizhantj.com'
 - 'aiztl.eloquii.com'
@@ -53004,6 +53005,7 @@ payload:
 - 'analytics.churchtools.website'
 - 'analytics.churnzero.net'
 - 'analytics.cibcrewards.com'
+- 'analytics.cinecat.eu'
 - 'analytics.cinematoday.jp'
 - 'analytics.cirroenergy.com'
 - 'analytics.cityskydive.nl'
@@ -737858,6 +737860,7 @@ payload:
 - 'umami.mcpgood.com'
 - 'umami.mertwang.top'
 - 'umami.napoboczu.pl'
+- 'umami.reelix.ac'
 - 'umami.shiaqiang.cv'
 - 'umami.stayspiced.com'
 - 'umami.trackiq.com'
