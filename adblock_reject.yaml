@@ -3,9 +3,9 @@
 # Homepage: https://github.com/REIJI007/AdBlock_Rule_For_Clash
 # LICENSE1: https://github.com/REIJI007/AdBlock_Rule_For_Clash/blob/main/LICENSE-GPL 3.0
 # LICENSE2: https://github.com/REIJI007/AdBlock_Rule_For_Clash/blob/main/LICENSE-CC-BY-NC-SA 4.0
-# Generated on: 2026-12-12 11:48:35
+# Generated on: 2026-12-13 03:01:02
 # Generated AdBlock rules
-# Total entries: 780021
+# Total entries: 780023
 
 payload:
 - '0--skitch--0.tt.omtrdc.net'
@@ -650794,6 +650794,7 @@ payload:
 - 'prod.emailvision.panel.net.daraz.com'
 - 'prod.eulerian.io'
 - 'prod.event.mwm-asset-manager.mwmwebapis.com'
+- 'prod.events.mwm-publishing-platform.mwmwebapis.com'
 - 'prod.happycustomer.io'
 - 'prod.hot-india.com'
 - 'prod.instantfapcams.com'
@@ -709641,6 +709642,7 @@ payload:
 - 'stats.crosshair.dev'
 - 'stats.cruisingpower.com'
 - 'stats.crunchtime.fun'
+- 'stats.crustat.com'
 - 'stats.crypdit.com'
 - 'stats.cuddlers.co.za'
 - 'stats.curd.io'
