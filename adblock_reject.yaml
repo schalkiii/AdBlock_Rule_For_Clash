@@ -3,9 +3,9 @@
 # Homepage: https://github.com/REIJI007/AdBlock_Rule_For_Clash
 # LICENSE1: https://github.com/REIJI007/AdBlock_Rule_For_Clash/blob/main/LICENSE-GPL 3.0
 # LICENSE2: https://github.com/REIJI007/AdBlock_Rule_For_Clash/blob/main/LICENSE-CC-BY-NC-SA 4.0
-# Generated on: 2026-12-16 22:57:38
+# Generated on: 2026-12-17 06:27:03
 # Generated AdBlock rules
-# Total entries: 797014
+# Total entries: 797017
 
 payload:
 - '0--skitch--0.tt.omtrdc.net'
@@ -131881,6 +131881,7 @@ payload:
 - 'dozong-sftpuments-zong-sftpar13.net.daraz.com'
 - 'dozong-stagingfood.autumn.net.daraz.com'
 - 'dp-api-blendedscore-2-0-4.accountariemonn.tt-qe-ci1.omtrdc.net'
+- 'dp-collect.elementagames.com'
 - 'dp-svw.net.daraz.com'
 - 'dp.barclaycardus.com'
 - 'dp.barclaysus.com'
@@ -505486,6 +505487,7 @@ payload:
 - 'evt.mrandmrssmith.com'
 - 'evt.mxplay.com'
 - 'evt.optisantis.io'
+- 'evt.red-conversion.com'
 - 'evt.technrityam.com'
 - 'evtai.coegawear.com'
 - 'evthz.maisonmiru.com'
@@ -606545,6 +606547,7 @@ payload:
 - 'log.dzen.ru'
 - 'log.easy39.com'
 - 'log.ecgh.dk'
+- 'log.elementagames.com'
 - 'log.enuri.com'
 - 'log.espn.com'
 - 'log.estand.jp'
@@ -671082,6 +671085,7 @@ payload:
 - 'realtalk.talk2meapp.org'
 - 'realtime-logger.production-public.tubi.io'
 - 'realtime-profiling.datarize.ai'
+- 'realtime-signalr.roblox.com'
 - 'realtimeanalytics.yext.com'
 - 'realtimely.io'
 - 'realtors.eq.delwebb.com'
@@ -736291,7 +736295,6 @@ payload:
 - 'telemetry.xhlive.cam'
 - 'telemetry.zoom.us'
 - 'telemetry.zpan.space'
-- 'telemetrydeck.com'
 - 'telempdf.vepormas.com'
 - 'teleport.livemote.com'
 - 'teleport.soom.la'
