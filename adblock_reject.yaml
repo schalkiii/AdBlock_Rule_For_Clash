@@ -3,9 +3,9 @@
 # Homepage: https://github.com/REIJI007/AdBlock_Rule_For_Clash
 # LICENSE1: https://github.com/REIJI007/AdBlock_Rule_For_Clash/blob/main/LICENSE-GPL 3.0
 # LICENSE2: https://github.com/REIJI007/AdBlock_Rule_For_Clash/blob/main/LICENSE-CC-BY-NC-SA 4.0
-# Generated on: 2026-12-15 16:04:30
+# Generated on: 2026-12-16 11:44:48
 # Generated AdBlock rules
-# Total entries: 797008
+# Total entries: 797012
 
 payload:
 - '0--skitch--0.tt.omtrdc.net'
@@ -54102,6 +54102,7 @@ payload:
 - 'analytics.moliagromarket.online'
 - 'analytics.mondotv.jp'
 - 'analytics.monetha.io'
+- 'analytics.morphe-patches.software'
 - 'analytics.morphe.software'
 - 'analytics.motoemotostore.it'
 - 'analytics.move.ru'
@@ -552237,6 +552238,7 @@ payload:
 - 'hk2d.tourismemauricie.com'
 - 'hk6cklf200or9vof.partner.net.daraz.com'
 - 'hkaguq.daycellmall.com'
+- 'hkai.io'
 - 'hkcciq.westfaelischer-jobanzeiger.de'
 - 'hkcmd.hspdiesel.com'
 - 'hkg.net.daraz.com'
@@ -665979,6 +665981,7 @@ payload:
 - 'promo.nsfwlivechat.com'
 - 'promo.omg.adult'
 - 'promo.porndudecams.com'
+- 'promo.psvgamestudio.com'
 - 'promo.rmidirect.com'
 - 'promo.roadie.com'
 - 'promo.rymarz-zdort.com'
@@ -680580,6 +680583,7 @@ payload:
 - 'sbpiu.prospectingondemand.com'
 - 'sbpzeq.lululemon.com.au'
 - 'sbrands.lookfantastic.com'
+- 'sbs-log.cloud.sbs.co.kr'
 - 'sbs.tt.omtrdc.net'
 - 'sbtcorp.tt.omtrdc.net'
 - 'sbttlj.togetter.com'
