@@ -3,9 +3,9 @@
 # Homepage: https://github.com/REIJI007/AdBlock_Rule_For_Clash
 # LICENSE1: https://github.com/REIJI007/AdBlock_Rule_For_Clash/blob/main/LICENSE-GPL 3.0
 # LICENSE2: https://github.com/REIJI007/AdBlock_Rule_For_Clash/blob/main/LICENSE-CC-BY-NC-SA 4.0
-# Generated on: 2026-12-16 11:44:48
+# Generated on: 2026-12-16 22:57:38
 # Generated AdBlock rules
-# Total entries: 797012
+# Total entries: 797014
 
 payload:
 - '0--skitch--0.tt.omtrdc.net'
@@ -51081,6 +51081,7 @@ payload:
 - 'agi-static.indiatimes.com'
 - 'agilecrm.com'
 - 'agilenttechnologies.tt.omtrdc.net'
+- 'agilesrv.com'
 - 'agility.cartoonnetwork.com'
 - 'agility.cnn.com'
 - 'agility.cnvrm.com'
@@ -53548,6 +53549,7 @@ payload:
 - 'analytics.fukugyo.app'
 - 'analytics.fukusatogama33.com'
 - 'analytics.funjet.com'
+- 'analytics.funsites.app'
 - 'analytics.futuro360.com'
 - 'analytics.fxonlinebanking.com'
 - 'analytics.gamefinity.io'
