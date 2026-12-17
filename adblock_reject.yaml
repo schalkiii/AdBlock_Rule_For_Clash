@@ -3,9 +3,9 @@
 # Homepage: https://github.com/REIJI007/AdBlock_Rule_For_Clash
 # LICENSE1: https://github.com/REIJI007/AdBlock_Rule_For_Clash/blob/main/LICENSE-GPL 3.0
 # LICENSE2: https://github.com/REIJI007/AdBlock_Rule_For_Clash/blob/main/LICENSE-CC-BY-NC-SA 4.0
-# Generated on: 2026-12-17 06:27:03
+# Generated on: 2026-12-17 10:45:12
 # Generated AdBlock rules
-# Total entries: 797017
+# Total entries: 797019
 
 payload:
 - '0--skitch--0.tt.omtrdc.net'
@@ -75344,6 +75344,7 @@ payload:
 - 'brueggemann.myavlive.com'
 - 'bruenor.tt.omtrdc.net'
 - 'brugl.yerbamagic.com'
+- 'bruisedpollution.com'
 - 'bruixo-bw.net.daraz.com'
 - 'brujula.carmemcarvalho.com'
 - 'brukbet-virus.tt.omtrdc.net'
@@ -751451,6 +751452,7 @@ payload:
 - 'truststagingstagegemchests.net.daraz.com'
 - 'trustsuite.goasrv.com'
 - 'truth.net.mydays.de'
+- 'truthful-game.com'
 - 'truthjihad.go-static.info'
 - 'truthjustice.goasrv.com'
 - 'trve24.net.daraz.com'
