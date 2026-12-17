@@ -3,9 +3,9 @@
 # Homepage: https://github.com/REIJI007/AdBlock_Rule_For_Clash
 # LICENSE1: https://github.com/REIJI007/AdBlock_Rule_For_Clash/blob/main/LICENSE-GPL 3.0
 # LICENSE2: https://github.com/REIJI007/AdBlock_Rule_For_Clash/blob/main/LICENSE-CC-BY-NC-SA 4.0
-# Generated on: 2026-12-17 16:59:16
+# Generated on: 2026-12-17 23:34:37
 # Generated AdBlock rules
-# Total entries: 797020
+# Total entries: 797031
 
 payload:
 - '0--skitch--0.tt.omtrdc.net'
@@ -48058,6 +48058,7 @@ payload:
 - 'adevopsns2licationsdocker.net.daraz.com'
 - 'adex.kintetsu-re.co.jp'
 - 'adex.predear.com'
+- 'adexchangeclear.com'
 - 'adf.rettungshunde-sealdogs.com'
 - 'adf.underhentai.net'
 - 'adfgdsd2.adskiller.com'
@@ -48212,6 +48213,7 @@ payload:
 - 'admd7admadmadm0motieas.net.daraz.com'
 - 'admdsfreya.net.daraz.com'
 - 'admeasure.hh-online.jp'
+- 'admediacore.com'
 - 'admeira.ch'
 - 'admemailvisionbackend.net.daraz.com'
 - 'admetric-partneri-localhost.net.daraz.com'
@@ -56691,6 +56693,7 @@ payload:
 - 'api.habitatconsultorios.com.br'
 - 'api.hablandodeobesidad.com'
 - 'api.halftonelab.com'
+- 'api.haobird.site'
 - 'api.happycustomer.io'
 - 'api.hcleanoil.com.br'
 - 'api.healthlife.magazine4you.site'
@@ -72472,6 +72475,7 @@ payload:
 - 'bonus.net.daraz.com'
 - 'bonusprint.tractorsupply.tt.omtrdc.net'
 - 'bonusprogramm.net.daraz.com'
+- 'bony-teaching.com'
 - 'boo021managementtrap.0-058.net.daraz.com'
 - 'booadmin.0-astrologie-api1webw17sellerpackaging-profile-pay.net.daraz.com'
 - 'booadmin.00-be.net.daraz.com'
@@ -520613,6 +520617,7 @@ payload:
 - 'ghisa.subito.it'
 - 'ghisableghns.emailvision.net.daraz.com'
 - 'ghj8d6fzy5.poolpowershop.de'
+- 'ghjyujgygjk.live'
 - 'ghk8s-prdi.r-dw-1.net.daraz.com'
 - 'ghkubernetes-ns2pi.r-dw-1.net.daraz.com'
 - 'ghl.reussircommetherapeute.com'
@@ -621681,6 +621686,7 @@ payload:
 - 'meta.kraina-doznan.pl'
 - 'meta.laurelbathhouse.com'
 - 'meta.playboard.gg'
+- 'meta.rtb.hurelax.com'
 - 'meta.scooper.pl'
 - 'meta01.www.k8s.partner.net.daraz.com'
 - 'meta01dnr-es-1.net.daraz.com'
@@ -634084,6 +634090,7 @@ payload:
 - 'nomsc.kpn.com'
 - 'nomurasecurities.tt.omtrdc.net'
 - 'non.li'
+- 'noobstriker.com'
 - 'noor.jannexa.com'
 - 'noor.lumibrass.com'
 - 'nope.arabxforum.com'
@@ -668744,6 +668751,7 @@ payload:
 - 'qo.mediajel.com'
 - 'qoairs.scholl-shoes.com'
 - 'qoaziq.freddy.com'
+- 'qobbt.top'
 - 'qobuz.surveysparrow.com'
 - 'qoeejx.bizzbee.com'
 - 'qoejxbvm5dznkhr-c.adktrack44.xyz'
@@ -674590,6 +674598,7 @@ payload:
 - 'risingtidegames.net.daraz.com'
 - 'risk-api-tests.accountausflphdisp01-vip.tt-qe2.omtrdc.net'
 - 'risk.aonunited.com'
+- 'riskaudioblinked.com'
 - 'riskpoc.trip.com'
 - 'riteaid.tt.omtrdc.net'
 - 'ritgfq8zqe7vqxw86.me3fj71i3f39b4h.cyou'
@@ -738105,6 +738114,7 @@ payload:
 - 'titomacia.net.anwalt.de'
 - 'tittendestages.net.anwalt.de'
 - 'tivan.naver.com'
+- 'tivan.video.yahoo.com'
 - 'tivipdd.buscamed.com'
 - 'tivixv.nutribullet.com'
 - 'tivo.gtm.agencia241.com'
@@ -793409,6 +793419,7 @@ payload:
 - 'zbfszb.calpis-shop.jp'
 - 'zbggm.jellyroll615.com'
 - 'zbgqgh.ozerty.com'
+- 'zbhuafx.com'
 - 'zbk.fapnow.xxx'
 - 'zbl-int.net.daraz.com'
 - 'zblbp.dukeshealth.com.au'
