@@ -3,9 +3,9 @@
 # Homepage: https://github.com/REIJI007/AdBlock_Rule_For_Clash
 # LICENSE1: https://github.com/REIJI007/AdBlock_Rule_For_Clash/blob/main/LICENSE-GPL 3.0
 # LICENSE2: https://github.com/REIJI007/AdBlock_Rule_For_Clash/blob/main/LICENSE-CC-BY-NC-SA 4.0
-# Generated on: 2026-12-18 10:20:26
+# Generated on: 2026-12-18 16:26:21
 # Generated AdBlock rules
-# Total entries: 797031
+# Total entries: 797032
 
 payload:
 - '0--skitch--0.tt.omtrdc.net'
@@ -52470,6 +52470,7 @@ payload:
 - 'amazonwebservicesinc.tt.omtrdc.net'
 - 'amazonwebstore.tt.omtrdc.net'
 - 'ambasadorky.zenyzenam.cz'
+- 'ambersequence.com'
 - 'ambidextrously-erotic.xhamsterlive.info'
 - 'ambition.net.daraz.com'
 - 'amc.nlmc.dev'
