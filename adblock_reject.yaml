@@ -3,9 +3,9 @@
 # Homepage: https://github.com/REIJI007/AdBlock_Rule_For_Clash
 # LICENSE1: https://github.com/REIJI007/AdBlock_Rule_For_Clash/blob/main/LICENSE-GPL 3.0
 # LICENSE2: https://github.com/REIJI007/AdBlock_Rule_For_Clash/blob/main/LICENSE-CC-BY-NC-SA 4.0
-# Generated on: 2026-12-18 23:16:37
+# Generated on: 2026-12-19 03:46:17
 # Generated AdBlock rules
-# Total entries: 797043
+# Total entries: 797046
 
 payload:
 - '0--skitch--0.tt.omtrdc.net'
@@ -65536,6 +65536,7 @@ payload:
 - 'belajarmatematika062stage-mca.net.daraz.com'
 - 'belajarmatematika062stageobong.net.daraz.com'
 - 'belanger.net.anwalt.de'
+- 'belatedexternal.com'
 - 'belatinamericaav.net.daraz.com'
 - 'belbellayy-stage-obong.net.daraz.com'
 - 'belbellayy.net.daraz.com'
@@ -663367,6 +663368,7 @@ payload:
 - 'plumbus.nexspark.com'
 - 'plumbus.nexspark.org'
 - 'plume.canardbourre.fr'
+- 'plump-plastic.com'
 - 'plus.bezvavlasy.cz'
 - 'plus.mameradivlasy.cz'
 - 'plus.nurseregistry.com'
@@ -754678,6 +754680,7 @@ payload:
 - 'unet.net.daraz.com'
 - 'unf.wyndhamhotelgroup.tt.omtrdc.net'
 - 'unfilteredsessionswithjen.tt.omtrdc.net'
+- 'unfolded-uncle.com'
 - 'unfoldedtrade.com'
 - 'ungdomsskolen-staging-stage.asp.net.daraz.com'
 - 'ungdomsskolen-staging-stage.hasani.net.daraz.com'
