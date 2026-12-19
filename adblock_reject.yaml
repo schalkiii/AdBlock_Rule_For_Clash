@@ -3,9 +3,9 @@
 # Homepage: https://github.com/REIJI007/AdBlock_Rule_For_Clash
 # LICENSE1: https://github.com/REIJI007/AdBlock_Rule_For_Clash/blob/main/LICENSE-GPL 3.0
 # LICENSE2: https://github.com/REIJI007/AdBlock_Rule_For_Clash/blob/main/LICENSE-CC-BY-NC-SA 4.0
-# Generated on: 2026-12-19 21:39:59
+# Generated on: 2026-12-20 01:52:59
 # Generated AdBlock rules
-# Total entries: 797047
+# Total entries: 797049
 
 payload:
 - '0--skitch--0.tt.omtrdc.net'
@@ -654791,6 +654791,7 @@ payload:
 - 'paforoner.net.daraz.com'
 - 'paforosner-alpha.net.daraz.com'
 - 'pag.net.daraz.com'
+- 'pagazqoxgn.de'
 - 'page-aejp.nagase-foods.com'
 - 'page-aejp.nagase.co.jp'
 - 'page-aejp.nagase.com'
@@ -676902,6 +676903,7 @@ payload:
 - 'rubolite.ems-dental.com'
 - 'rubrikinc.tt.omtrdc.net'
 - 'rudder-server-prd.arena.im'
+- 'rude-movie.com'
 - 'rudimentarytheoreticalrome.com'
 - 'rudr-events.joybird.com'
 - 'ruefll.kahi.co.kr'
