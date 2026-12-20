@@ -3,9 +3,9 @@
 # Homepage: https://github.com/REIJI007/AdBlock_Rule_For_Clash
 # LICENSE1: https://github.com/REIJI007/AdBlock_Rule_For_Clash/blob/main/LICENSE-GPL 3.0
 # LICENSE2: https://github.com/REIJI007/AdBlock_Rule_For_Clash/blob/main/LICENSE-CC-BY-NC-SA 4.0
-# Generated on: 2026-12-20 22:33:52
+# Generated on: 2026-12-21 02:46:36
 # Generated AdBlock rules
-# Total entries: 797049
+# Total entries: 797050
 
 payload:
 - '0--skitch--0.tt.omtrdc.net'
@@ -85609,6 +85609,7 @@ payload:
 - 'center.goaserv.com'
 - 'centermarkplacements.actonservice.com'
 - 'centerparcsoperating.tt.omtrdc.net'
+- 'centinelanalytica.com'
 - 'centionetione.tt.omtrdc.net'
 - 'centipede.davimug.com'
 - 'centos-systemd-docker.net.daraz.com'
