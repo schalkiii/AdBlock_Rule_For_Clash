@@ -3,9 +3,9 @@
 # Homepage: https://github.com/REIJI007/AdBlock_Rule_For_Clash
 # LICENSE1: https://github.com/REIJI007/AdBlock_Rule_For_Clash/blob/main/LICENSE-GPL 3.0
 # LICENSE2: https://github.com/REIJI007/AdBlock_Rule_For_Clash/blob/main/LICENSE-CC-BY-NC-SA 4.0
-# Generated on: 2026-12-21 14:32:09
+# Generated on: 2026-12-22 00:03:38
 # Generated AdBlock rules
-# Total entries: 797052
+# Total entries: 797056
 
 payload:
 - '0--skitch--0.tt.omtrdc.net'
@@ -100886,6 +100886,7 @@ payload:
 - 'collector.power.dk'
 - 'collector.power.fi'
 - 'collector.prod.expedia.com'
+- 'collector.pulse-internal-pre.schibsted.io'
 - 'collector.quizzop.com'
 - 'collector.reelevant.com'
 - 'collector.retailcrm.pro'
@@ -118101,6 +118102,7 @@ payload:
 - 'dc.reiseversicherung.de'
 - 'dc.repsol.com'
 - 'dc.repsol.es'
+- 'dc.schibsted.io'
 - 'dc.stenaline.co.uk'
 - 'dc.stenaline.com'
 - 'dc.stenaline.cz'
@@ -136404,6 +136406,7 @@ payload:
 - 'e.heytoki.de'
 - 'e.hi-talents.com'
 - 'e.hiclary.com'
+- 'e.higgsfield.ai'
 - 'e.hillsideautorepair.com'
 - 'e.hio.ai'
 - 'e.hirechain.io'
@@ -796247,6 +796250,7 @@ payload:
 - 'zre3u5.r3cm882yhur7pchyluz2vrmhxzgil4mv.cyou'
 - 'zrevo.viranijewelers.com'
 - 'zrgwgd.sake100.com'
+- 'zripuzonhtuh.de'
 - 'zrjvg.splits59.com'
 - 'zrjzi.geturbanleaf.com'
 - 'zrknjk.countrystorecatalog.com'
