@@ -3,9 +3,9 @@
 # Homepage: https://github.com/REIJI007/AdBlock_Rule_For_Clash
 # LICENSE1: https://github.com/REIJI007/AdBlock_Rule_For_Clash/blob/main/LICENSE-GPL 3.0
 # LICENSE2: https://github.com/REIJI007/AdBlock_Rule_For_Clash/blob/main/LICENSE-CC-BY-NC-SA 4.0
-# Generated on: 2026-12-21 08:53:27
+# Generated on: 2026-12-21 14:32:09
 # Generated AdBlock rules
-# Total entries: 797050
+# Total entries: 797052
 
 payload:
 - '0--skitch--0.tt.omtrdc.net'
@@ -71363,6 +71363,7 @@ payload:
 - 'blast.biomogging.com'
 - 'blau-subdomain.b.information.blau.de'
 - 'blauw.actonservice.com'
+- 'blazingcdn.link'
 - 'blbcar10lbcar10tstrap.0-030.net.daraz.com'
 - 'blcanalisisclinicosstaging.freshmaza.net.daraz.com'
 - 'blcanalisisclinicosstagingdoitruy.net.daraz.com'
@@ -745881,6 +745882,7 @@ payload:
 - 'track.updates.ugcma.com'
 - 'track.updates.vyond.com'
 - 'track.us.comms.pwc.com'
+- 'track.usa-memoryhealth.com'
 - 'track.usagranite.com'
 - 'track.usasjbtracking.com'
 - 'track.uscaacademy.com'
