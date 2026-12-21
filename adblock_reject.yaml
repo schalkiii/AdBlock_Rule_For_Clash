@@ -3,9 +3,9 @@
 # Homepage: https://github.com/REIJI007/AdBlock_Rule_For_Clash
 # LICENSE1: https://github.com/REIJI007/AdBlock_Rule_For_Clash/blob/main/LICENSE-GPL 3.0
 # LICENSE2: https://github.com/REIJI007/AdBlock_Rule_For_Clash/blob/main/LICENSE-CC-BY-NC-SA 4.0
-# Generated on: 2026-12-22 00:03:38
+# Generated on: 2026-12-22 07:01:51
 # Generated AdBlock rules
-# Total entries: 797056
+# Total entries: 797058
 
 payload:
 - '0--skitch--0.tt.omtrdc.net'
@@ -516871,6 +516871,7 @@ payload:
 - 'g43w0bnaoxexst9u.myavlive.com'
 - 'g4b-stg.net.daraz.com'
 - 'g4b.net.daraz.com'
+- 'g4blin.ru'
 - 'g4djf99ms2gydp2i.javhihi.net.daraz.com'
 - 'g4djf99ms2gydp2i.nautilus.net.daraz.com'
 - 'g4djf99ms2gydp2i.net.daraz.com'
@@ -674796,6 +674797,7 @@ payload:
 - 'rmcje.remedymeds.com'
 - 'rmdvca.belvilla.de'
 - 'rmdwf.franciskurkdjian.com'
+- 'rmetrics.ru'
 - 'rmetrix.superbid.net'
 - 'rmfah.guudies.co'
 - 'rmffg.tadibrothers.com'
