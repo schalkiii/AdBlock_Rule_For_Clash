@@ -3,9 +3,9 @@
 # Homepage: https://github.com/REIJI007/AdBlock_Rule_For_Clash
 # LICENSE1: https://github.com/REIJI007/AdBlock_Rule_For_Clash/blob/main/LICENSE-GPL 3.0
 # LICENSE2: https://github.com/REIJI007/AdBlock_Rule_For_Clash/blob/main/LICENSE-CC-BY-NC-SA 4.0
-# Generated on: 2026-12-23 10:51:53
+# Generated on: 2026-12-23 17:16:25
 # Generated AdBlock rules
-# Total entries: 797064
+# Total entries: 797070
 
 payload:
 - '0--skitch--0.tt.omtrdc.net'
@@ -48126,6 +48126,7 @@ payload:
 - 'adkwai.com'
 - 'adl.kkguan.com'
 - 'adl.national-lottery.co.uk'
+- 'adlbnbntyyvvti.com'
 - 'adlc-exchange.toast.com'
 - 'adldigital.tt.omtrdc.net'
 - 'adleads.com'
@@ -48997,6 +48998,7 @@ payload:
 - 'ads-proxy-aka.prod.bo.canal.canalplustech.pro'
 - 'ads-resources.waze.com'
 - 'ads-router-noneu.truecaller.com'
+- 'ads-sams.roocdn.com'
 - 'ads-sdk.mattel163.com'
 - 'ads-sdk.nianticlabs.com'
 - 'ads-segment-profile-noneu.truecaller.com'
@@ -542186,6 +542188,7 @@ payload:
 - 'gpuijq.mothercare.com.sa'
 - 'gpukye.holabirdsports.com'
 - 'gpveq.meuollie.com.br'
+- 'gpwcfnpuhfx.com'
 - 'gpzhcc.lapeyre.fr'
 - 'gq.9vkybcq1n1bxyo2blemzki.cfd'
 - 'gq2156pawfgbjwq0.authenticate.net.daraz.com'
@@ -574323,6 +574326,7 @@ payload:
 - 'kek.yourdream.love'
 - 'kellogg.tt.omtrdc.net'
 - 'kellywearstler.net.daraz.com'
+- 'kelpgrid.com'
 - 'kema.imperiux.cl'
 - 'kemqwb.footway.de'
 - 'kendall.net.daraz.com'
@@ -608377,6 +608381,7 @@ payload:
 - 'lvscpsmrt.com'
 - 'lvscqa221.tt.omtrdc.net'
 - 'lvspsn-test-sb1.net.mydays.de'
+- 'lvsptrack.com'
 - 'lvsvlan3126.tt-qe5.omtrdc.net'
 - 'lvsyaa.souqstore.com.br'
 - 'lvula.4joypaddles.com'
@@ -650390,6 +650395,7 @@ payload:
 - 'obus-in.dc.heytapmobile.com'
 - 'obutl.4patriots.com'
 - 'obvio.vetanatomia.com.br'
+- 'obviouswait.com'
 - 'obvvk.diyanu.com'
 - 'obwyfc.juwelo.fr'
 - 'obytag.kokiskashop.cz'
