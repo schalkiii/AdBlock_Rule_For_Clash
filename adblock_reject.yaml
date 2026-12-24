@@ -3,9 +3,9 @@
 # Homepage: https://github.com/REIJI007/AdBlock_Rule_For_Clash
 # LICENSE1: https://github.com/REIJI007/AdBlock_Rule_For_Clash/blob/main/LICENSE-GPL 3.0
 # LICENSE2: https://github.com/REIJI007/AdBlock_Rule_For_Clash/blob/main/LICENSE-CC-BY-NC-SA 4.0
-# Generated on: 2026-12-24 09:48:03
+# Generated on: 2026-12-24 15:57:54
 # Generated AdBlock rules
-# Total entries: 797072
+# Total entries: 797075
 
 payload:
 - '0--skitch--0.tt.omtrdc.net'
@@ -606683,6 +606683,7 @@ payload:
 - 'log.shemale.show'
 - 'log.shortbread.analytics.console.aws.a2z.com'
 - 'log.shortbread.aws.dev'
+- 'log.shortbread.console.api.aws'
 - 'log.shufoo.net'
 - 'log.sina.cn'
 - 'log.smartclearpro.com'
@@ -628271,6 +628272,7 @@ payload:
 - 'monitoring.net.daraz.com'
 - 'monitoring.paw-wow.de'
 - 'monitoring.rottne.com'
+- 'monitoring.senpai.house'
 - 'monitoring.sexfortokens.com'
 - 'monitoring.spankbanglive.com'
 - 'monitoring.strp.chat'
@@ -740657,6 +740659,7 @@ payload:
 - 'tools.rottne.com'
 - 'tools.runetki.co'
 - 'tools.sexfortokens.com'
+- 'tools.shortbread.panorama.console.api.aws'
 - 'tools.spankbanglive.com'
 - 'tools.stripchat.ooo'
 - 'tools.stripchat.porn'
