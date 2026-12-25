@@ -3,9 +3,9 @@
 # Homepage: https://github.com/REIJI007/AdBlock_Rule_For_Clash
 # LICENSE1: https://github.com/REIJI007/AdBlock_Rule_For_Clash/blob/main/LICENSE-GPL 3.0
 # LICENSE2: https://github.com/REIJI007/AdBlock_Rule_For_Clash/blob/main/LICENSE-CC-BY-NC-SA 4.0
-# Generated on: 2026-12-25 04:41:03
+# Generated on: 2026-12-25 08:43:48
 # Generated AdBlock rules
-# Total entries: 797077
+# Total entries: 797078
 
 payload:
 - '0--skitch--0.tt.omtrdc.net'
@@ -49156,6 +49156,7 @@ payload:
 - 'adserver.infotorg.se'
 - 'adserver.kimia.es'
 - 'adserver.kozoom.com'
+- 'adserver.pandora.com'
 - 'adserver.rtvdrenthe.nl'
 - 'adserver.rtvutrechtreclame.nl'
 - 'adserver.shadow.snapads.com'
