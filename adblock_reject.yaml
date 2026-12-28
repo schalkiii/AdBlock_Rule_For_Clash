@@ -3,9 +3,9 @@
 # Homepage: https://github.com/REIJI007/AdBlock_Rule_For_Clash
 # LICENSE1: https://github.com/REIJI007/AdBlock_Rule_For_Clash/blob/main/LICENSE-GPL 3.0
 # LICENSE2: https://github.com/REIJI007/AdBlock_Rule_For_Clash/blob/main/LICENSE-CC-BY-NC-SA 4.0
-# Generated on: 2026-12-28 10:09:47
+# Generated on: 2026-12-28 17:50:00
 # Generated AdBlock rules
-# Total entries: 438872
+# Total entries: 438874
 
 payload:
 - '0--skitch--0.tt.omtrdc.net'
@@ -153671,6 +153671,7 @@ payload:
 - 'evt.optisantis.io'
 - 'evt.red-conversion.com'
 - 'evt.technrityam.com'
+- 'evt.uchi.ru'
 - 'evtai.coegawear.com'
 - 'evthz.maisonmiru.com'
 - 'evts.ecocart.io'
@@ -311879,6 +311880,7 @@ payload:
 - 'px.adfulplatform.com'
 - 'px.adhigh.net'
 - 'px.bloomify.ca'
+- 'px.brandsystem.group'
 - 'px.bridgeconvert.com'
 - 'px.conta49.com.br'
 - 'px.dmp.zaloapp.com'
