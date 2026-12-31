@@ -3,9 +3,9 @@
 # Homepage: https://github.com/REIJI007/AdBlock_Rule_For_Clash
 # LICENSE1: https://github.com/REIJI007/AdBlock_Rule_For_Clash/blob/main/LICENSE-GPL 3.0
 # LICENSE2: https://github.com/REIJI007/AdBlock_Rule_For_Clash/blob/main/LICENSE-CC-BY-NC-SA 4.0
-# Generated on: 2026-12-31 14:22:32
+# Generated on: 2026-12-31 22:51:55
 # Generated AdBlock rules
-# Total entries: 445819
+# Total entries: 445824
 
 payload:
 - '0--skitch--0.tt.omtrdc.net'
@@ -129350,6 +129350,7 @@ payload:
 - 'dm.ropescoursesinc.com'
 - 'dm.sexfortokens.com'
 - 'dm.slim01.jp'
+- 'dm.slim02.jp'
 - 'dm.smasfleet.jp'
 - 'dm.smfl.jp'
 - 'dm.snowflake.tt.omtrdc.net'
@@ -231299,6 +231300,7 @@ payload:
 - 'laparolaailibristageparmakla.net.daraz.com'
 - 'laparolaailibristagingtoonget.net.daraz.com'
 - 'lapatilla.share.ntv.io'
+- 'lapax56.online'
 - 'lapaz.goasrv.com'
 - 'lapescheria.openapp.link'
 - 'lapiana.actonservice.com'
@@ -319258,6 +319260,7 @@ payload:
 - 'qtbs.0-astrologie-zong-stagingontroller-patner.net.daraz.com'
 - 'qtbsd.crocs.com'
 - 'qtcbscfrwqupn0h-c.adkoffer.fr'
+- 'qtcqacxq.cc'
 - 'qtcwxwvg.boston-hamburg.de'
 - 'qtd.myavlive.com'
 - 'qtdkxs.travellink.dk'
@@ -344987,6 +344990,7 @@ payload:
 - 'smarthack.risorse.it'
 - 'smartmediarep.com'
 - 'smartowner.actonservice.com'
+- 'smartrecoedge.com'
 - 'smartredirect.de'
 - 'smartrugged.smartm.com'
 - 'smartstrategyonline.actonservice.com'
@@ -442634,6 +442638,7 @@ payload:
 - 'zgpfu.ltbockl9zivumiikjm3nq4r7geuqcvk.cfd'
 - 'zgpon.heydude.uk'
 - 'zgqgig.skillbox.ru'
+- 'zgqqdllqu.cc'
 - 'zgrupowaniekibicow.go-static.info'
 - 'zgsdk.zhugeio.com'
 - 'zgsid.spaderma.com'
